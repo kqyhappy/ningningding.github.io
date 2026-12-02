@@ -1,3 +1,15 @@
+- title: "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models"
+  authors: "F. Ye and **N. Ding***"
+  description: "AAAI Conference on Artificial Intelligence (AAAI), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
+- title: "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms"
+  authors: "C. Lu<sup>†</sup>, Z. Li<sup>†</sup>, S. Zhang, L. Dong, Y. Wu, and **N. Ding***"
+  description: "AAAI Conference on Artificial Intelligence (AAAI), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
 - title: "Learning to Route LLMs from Implicit Cost-Performance Preferences via Meta-Learning"
   authors: "J. Zeng, M. Tang, and **N. Ding***"
   description: "International Joint Conference on Artificial Intelligence (IJCAI), 2026. <span style=\"color:#3a5581; font-weight:bold;\">(CCF B)</span>"
@@ -180,4 +192,3 @@
   type: conference
   links:
     paper: "https://ieeexplore.ieee.org/document/9155318"
-
