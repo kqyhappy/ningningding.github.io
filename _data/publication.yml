@@ -1,3 +1,27 @@
+- title: "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents"
+  authors: "J. Zeng, M. Zhang, M. Tang, M. Zhao, Y. Wu, and **N. Ding***"
+  description: "International Conference on Learning Representations (ICLR), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
+- title: "LaDex: Latent State Divergence Incentivizes Self-Exploration in LLM Reasoning"
+  authors: "J. Zeng, H. Wang, B. Chen, P. Gu, X. He, D. Li, J. Chen, **N. Ding**, and M. Zhao"
+  description: "International Conference on Learning Representations (ICLR), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
+- title: "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning"
+  authors: "A. Xiang, H. Chan, J. Wang, **N. Ding**, H. Zhuang, D. Ye, and M. Zhao"
+  description: "International Conference on Learning Representations (ICLR), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
+- title: "CogRL: Enhancing Cognitive Reasoning of LLM Agents via Reinforcement Learning"
+  authors: "X. Zhang, Q. Zou, X. Liu, J. Wang, Y. Cai, **N. Ding**, H. Wei, and M. Zhao"
+  description: "International Conference on Learning Representations (ICLR), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
+  type: conference
+  links:
+
 - title: "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models"
   authors: "F. Ye and **N. Ding***"
   description: "AAAI Conference on Artificial Intelligence (AAAI), 2027. <span style=\"color:#3a5581; font-weight:bold;\">(CCF A)</span>"
